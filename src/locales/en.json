@@ -1,0 +1,63 @@
+{
+  "appName": "Matbakhna",
+  "nav": { "recipes": "Recipes", "favorites": "Favourites", "basket": "Basket", "new": "New recipe", "main": "Main menu" },
+  "search": { "label": "Search for a recipe", "placeholder": "e.g. kibbeh" },
+  "categories": { "all": "All", "مقبلات": "Starters", "أطباق رئيسية": "Main dishes", "حلويات": "Desserts", "label": "Categories" },
+  "sort": { "label": "Sort by", "time": "Fastest", "title": "Name" },
+  "results_one": "{{count}} result",
+  "results_other": "{{count}} results",
+  "minutes": "{{value}} min",
+  "servings": "Serves {{value}}",
+  "mine": "My recipe",
+  "loading": "Loading recipes...",
+  "error": "Something went wrong while loading the recipes.",
+  "empty": "No recipes",
+  "recipe": {
+    "ingredients": "Ingredients",
+    "steps": "Method",
+    "addFavorite": "Add to favourites",
+    "removeFavorite": "Remove from favourites",
+    "addToBasket": "Add ingredients to the basket",
+    "added": "Ingredients are in the basket",
+    "back": "Back to recipes",
+    "notFound": "Recipe not found"
+  },
+  "favorites": { "title": "Favourites", "empty": "No favourite recipes yet" },
+  "basket": {
+    "title": "Shopping basket",
+    "empty": "The basket is empty",
+    "remaining": "{{count}} of {{total}} left",
+    "remove": "Remove {{name}}",
+    "clear": "Clear the basket",
+    "confirmTitle": "Clear the whole basket?",
+    "confirmText": "All ingredients will be removed. This cannot be undone.",
+    "cancel": "No, go back",
+    "confirm": "Yes, clear it",
+    "close": "Close"
+  },
+  "form": {
+    "heading": "New recipe",
+    "hint": "The recipe is saved in your browser.",
+    "title": "Recipe name",
+    "category": "Category",
+    "choose": "Choose a category",
+    "minutes": "Time in minutes",
+    "servings": "Servings",
+    "ingredients": "Ingredients (comma separated)",
+    "save": "Save the recipe",
+    "saving": "Saving..."
+  },
+  "errors": {
+    "titleMin": "The name needs at least 2 letters",
+    "titleMax": "The name is too long",
+    "category": "Choose a category",
+    "minutesInt": "Time must be a whole number",
+    "minutesMin": "At least 5 minutes",
+    "minutesMax": "At most 600 minutes",
+    "servingsMin": "At least one person",
+    "servingsMax": "At most 30 people",
+    "ingredients": "Write at least one ingredient"
+  },
+  "notFound": { "title": "Page not found", "home": "Back to home" },
+  "footer": "A learning project"
+}
