@@ -37,4 +37,8 @@ npm run dev
 
 ## النشر
 
-المشروع منشور على Vercel. ملف `vercel.json` فيه rewrite بيرجّع `index.html` لأي رابط، لحتى الروابط المباشرة متل `/recipes/3` تشتغل.
+المشروع منشور على GitHub Pages: https://fsc-student.github.io/matbakhna/
+
+- `base: '/matbakhna/'` بملف `vite.config.ts`، لأنو الموقع بمجلد باسم المستودع.
+- ملف `.github/workflows/deploy.yml` بيعمل `npm ci` و `npm run build` مع كل push على `main`، وبينشر مجلد `dist`.
+- بعد الـbuild، الـworkflow بينسخ `index.html` لملف `404.html`، لحتى الروابط المباشرة متل `/matbakhna/recipes/3` تشتغل.
