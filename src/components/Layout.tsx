@@ -7,7 +7,7 @@ import { Button } from "./ui/button";
 
 function navClass({ isActive }: { isActive: boolean }) {
   return cn(
-    "inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-medium whitespace-nowrap transition outline-none focus-visible:ring-[3px] focus-visible:ring-emerald-600/40 sm:px-4",
+    "inline-flex items-center gap-2 rounded-full px-2 py-2 text-sm font-medium whitespace-nowrap transition outline-none focus-visible:ring-[3px] focus-visible:ring-emerald-600/40 sm:px-4",
     isActive ? "bg-emerald-700 text-white" : "text-slate-700 hover:bg-slate-100",
   );
 }
@@ -34,7 +34,7 @@ export function Layout() {
           >
             {i18n.language === "ar" ? "English" : "عربي"}
           </Button>
-          <nav aria-label={t("nav.main")} className="-mx-1 flex w-full items-center gap-1 overflow-x-auto px-1 sm:ms-auto sm:w-auto">
+          <nav aria-label={t("nav.main")} className="flex w-full items-center justify-between gap-1 overflow-x-auto sm:ms-auto sm:w-auto sm:justify-start">
             <NavLink to="/" end className={navClass}>
               {t("nav.recipes")}
             </NavLink>
