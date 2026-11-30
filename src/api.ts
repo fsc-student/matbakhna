@@ -7,9 +7,14 @@ async function loadAll(): Promise<ApiRecipe[]> {
   return res.json();
 }
 
-export async function fetchRecipes(q: string, category?: Category): Promise<ApiRecipe[]> {
+export async function fetchRecipes(
+  q: string,
+  category?: Category,
+): Promise<ApiRecipe[]> {
   const all = await loadAll();
-  return all.filter((r) => r.title.includes(q.trim()) && (!category || r.category === category));
+  return all.filter(
+    (r) => r.title.includes(q.trim()) && (!category || r.category === category),
+  );
 }
 
 export async function fetchRecipe(id: number): Promise<ApiRecipe | undefined> {
